@@ -1,0 +1,16 @@
+{
+  "name": "eid-greeting",
+  "version": "1.0.0",
+  "description": "Modern Eid Mubarak greeting card generator with 6 creative designs",
+  "main": "server.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.37.3"
+  }
+}
